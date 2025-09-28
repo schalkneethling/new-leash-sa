@@ -1,0 +1,19 @@
+[project]
+name = "new-leash-sa"
+version = "0.1.0"
+description = "A hub to find rescued dogs in South Africa and give them a new forever home"
+readme = "README.md"
+authors = [
+    { name = "Schalk Neethling", email = "schalkneethling@duck.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "scrapy>=2.13.3",
+]
+
+[project.scripts]
+new-leash-sa = "new_leash_sa:main"
+
+[build-system]
+requires = ["uv_build>=0.8.22,<0.9.0"]
+build-backend = "uv_build"
